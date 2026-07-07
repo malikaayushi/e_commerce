@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="">
+    <div id="main" class=" h-full">
+    
+      <div id="navbar" class="border-2 h-20 ">
+          
+  
+        <nav class="bg-gray-800 fixed w-full h-20 py-4 text-[22px] z-20  start-0 border-b border-default">
+        <div class="w-full flex items-center justify-between mx-10 my-1 p-2">
+          <h2 class="text-white">Welcome! Enjoy shoping</h2>
+          <div class="flex mx-20 items-center">
+            <!-- <h2 class="text-white">Welcome! Enjoy shoping</h2> -->
+            <ul class="flex flex-col p-4 md:p-0 mt-4 font-medium border border-default rounded-base
+             bg-neutral-secondary-soft md:space-x-8 rtl:space-x-reverse md:flex-row md:mt-0 md:border-0 
+             md:bg-neutral-primary">
+              <li>
+                <button id="homebtn" class="block py-2 px-3 text-white bg-brand rounded-sm md:bg-transparent 
+                md:text-fg-brand md:p-0" aria-current="page">Home</button>
+              </li>
+              <li>
+                <button id="cartbtn" class="block py-2 px-3 text-white  text-heading rounded hover:bg-neutral-tertiary 
+                md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0
+                 md:dark:hover:bg-transparent">Cart</button>
+              </li>
+              <li>
+                <button id="wishlistbtn" class="block py-2 px-3 text-white  text-heading rounded hover:bg-neutral-tertiary 
+                md:hover:bg-transparent md:border-0 md:hover:text-fg-brand
+                 md:p-0 md:dark:hover:bg-transparent">Wishlist</button>
+              </li>
+              
+            </ul>
+          </div>
+        </div>
+      </nav>
+
+      </div>
+        
+        <div id="home" class="">
+          <div id="productBox" class="grid grid-cols-4  gap-6 p-6"></div>></div>
+        </div>
+        <div id="cart" class="grid grid-cols-4  gap-6 p-6"></div>
+
+    </div>
+    <script src="home.js"></script>
+    <script src="cart.js"></script>
+</body>
+</html>
