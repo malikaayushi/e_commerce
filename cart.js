@@ -1,4 +1,3 @@
-
 let quantity = 1;
 
 let store = retrivetasks();
